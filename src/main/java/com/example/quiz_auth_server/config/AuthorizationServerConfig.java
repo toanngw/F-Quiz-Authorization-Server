@@ -92,7 +92,7 @@ public class AuthorizationServerConfig {
                 .clientAuthenticationMethod(ClientAuthenticationMethod.CLIENT_SECRET_BASIC)
                 .authorizationGrantType(AuthorizationGrantType.AUTHORIZATION_CODE)
                 .authorizationGrantType(AuthorizationGrantType.REFRESH_TOKEN)
-                .redirectUri("http://localhost:8082/login/oauth2/code/auth-server")
+                .redirectUri("http://localhost:8082/login/oauth2/code/my-auth-server")
                 .postLogoutRedirectUri("http://localhost:8082")
                 .scope(OidcScopes.OPENID)
                 .scope(OidcScopes.PROFILE)
